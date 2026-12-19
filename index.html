@@ -1,1 +1,118 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sonika Mehndi Artist</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#fff8f0;color:#392016}
+header{background:#641c25;color:white;text-align:center;padding:35px 15px}
+header h1{font-size:34px;margin:5px}
+header p{color:#ffe1b0}
+nav{background:#40141b;padding:15px;text-align:center}
+nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
+.hero{text-align:center;padding:55px 15px;background:#f6dfca}
+.hero h2{font-size:30px;color:#741f32}
+.btn{display:inline-block;background:#168b46;color:white;padding:13px 22px;border-radius:30px;text-decoration:none;margin:8px;font-weight:bold}
+section{padding:35px 15px;text-align:center}
+h2{color:#791f36}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1000px;margin:auto}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:12px;box-shadow:0 3px 10px #aaa}
+.services{display:flex;flex-wrap:wrap;justify-content:center;gap:15px}
+.services div{background:#f4dfd1;padding:20px;border-radius:12px;min-width:140px;font-weight:bold}
+.contact{background:#641c25;color:white}
+.contact h2{color:#ffe1b0}
+footer{background:#321117;color:white;text-align:center;padding:18px}
+@media(max-width:600px){
+.gallery{grid-template-columns:repeat(2,1fr)}
+.gallery img{height:180px}
+header h1{font-size:27px}
+nav a{margin:5px;font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Sonika Mehndi Artist</h1>
+<p>Beautiful Mehndi Designs For Every Special Occasion</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>Welcome To Sonika Mehndi Artist</h2>
+<p>Make Your Special Day More Beautiful With Our Mehndi Designs.</p>
+<a class="btn" href="https://wa.me/919052573371">Book On WhatsApp</a>
+<a class="btn" href="tel:9052573371">Call Now</a>
+</div>
+
+<section id="services">
+<h2>Our Mehndi Services</h2>
+<div class="services">
+<div>Bridal Mehndi</div>
+<div>Arabic Mehndi</div>
+<div>Rajasthani Mehndi</div>
+<div>Marwadi Mehndi</div>
+<div>Traditional Mehndi</div>
+<div>Festival Mehndi</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Our Mehndi Gallery</h2>
+<p>Beautiful Mehndi Designs</p>
+<div class="gallery" id="photos"></div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+<h3>Sonika Mehndi Artist</h3>
+<p>📍 Pasupati Supermarket, Tirupati 517501</p>
+<p>📞 9052573371</p>
+<a class="btn" href="tel:9052573371">Call Now</a>
+<a class="btn" href="https://wa.me/919052573371">WhatsApp Booking</a>
+</section>
+
+<footer>
+<p>© 2026 Sonika Mehndi Artist. All Rights Reserved.</p>
+</footer>
+
+<script>
+const photos = [
+"IMG-20260404-WA0002.jpg",
+"IMG-20260404-WA0004.jpg",
+"IMG-20260404-WA0006.jpg",
+"IMG-20260404-WA0008.jpg",
+"IMG-20260404-WA0010.jpg",
+"IMG-20260404-WA0013.jpg",
+"IMG-20260404-WA0024.jpg",
+"IMG-20260404-WA0025.jpg",
+"IMG-20260404-WA0026.jpg",
+"IMG-20260404-WA0027.jpg",
+"IMG-20260404-WA0240.jpg",
+"IMG-20260404-WA0285.jpg",
+"IMG-20260404-WA0291.jpg",
+"IMG-20260404-WA0301.jpg",
+"IMG-20260404-WA0317.jpg",
+"IMG-20260404-WA0336.jpg",
+"IMG-20260404-WA0341.jpg",
+"IMG-20260404-WA0342.jpg",
+"IMG-20260404-WA0343.jpg",
+"IMG-20260404-WA0347.jpg"
+];
+
+document.getElementById("photos").innerHTML =
+photos.map(photo => `<img src="${photo}" alt="Sonika Mehndi Design" loading="lazy">`).join("");
+</script>
+
+</body>
+</html>
+
